@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.5",
-  "title": "MarketMind AI 7.5",
-  "notes": "כפתור \"בדוק עדכון תוכנה\": לחיצה על הלוגו למעלה, או בתחתית דף העזרה.",
-  "versionCode": 46,
-  "versionName": "7.5",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.5/MarketMind-AI.apk",
-  "appNotes": "בדיקת עדכון תוכנה ידנית: לחיצה על הלוגו למעלה\nבלי תפריט פתיחה — הכול נטען אוטומטית\nתחזית המדד והסריקות מהשרת",
+  "tag": "android-v7.6",
+  "title": "MarketMind AI 7.6",
+  "notes": "ידיעות משפטיות/רגולטוריות נספרות רק כשהחברה עצמה מוזכרת ויש מונח משפטי מובהק.\nכותרות חדשות באנגלית מתורגמות לעברית.\nתוקן: תוצאות סריקת ארה״ב מהשרת לא הגיעו לאפליקציה.",
+  "versionCode": 47,
+  "versionName": "7.6",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.6/MarketMind-AI.apk",
+  "appNotes": "כותרות חדשות בעברית\nאזהרות משפטיות רק על ידיעות שבאמת עוסקות בחברה\nתוקן: סריקת ארה״ב מהשרת מגיעה שוב",
   "force": false
 }
