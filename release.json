@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.6",
-  "title": "MarketMind AI 7.6",
-  "notes": "ידיעות משפטיות/רגולטוריות נספרות רק כשהחברה עצמה מוזכרת ויש מונח משפטי מובהק.\nכותרות חדשות באנגלית מתורגמות לעברית.\nתוקן: תוצאות סריקת ארה״ב מהשרת לא הגיעו לאפליקציה.",
-  "versionCode": 47,
-  "versionName": "7.6",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.6/MarketMind-AI.apk",
-  "appNotes": "כותרות חדשות בעברית\nאזהרות משפטיות רק על ידיעות שבאמת עוסקות בחברה\nתוקן: סריקת ארה״ב מהשרת מגיעה שוב",
+  "tag": "android-v7.7",
+  "title": "MarketMind AI 7.7",
+  "notes": "המלצות יציבות: הדירוג מחושב רק על ימי מסחר סגורים ומשתנה פעם ביום.\nזיכרון לרשימה: מניה נשארת ב-10 המובילות כל עוד היא בין 15 המובילות; מניה חדשה צריכה לעקוף את המקום העשירי.\nבכל מניה: \"חדשה ברשימה\" או \"ברשימה מאז\", ומתחת לרשימה — מי יצאה ולמה.",
+  "versionCode": 48,
+  "versionName": "7.7",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.7/MarketMind-AI.apk",
+  "appNotes": "10 המובילות יציבות יותר — מתעדכנות פעם ביום, אחרי סגירה\nמסומן מי חדשה ברשימה ומי יצאה ולמה",
   "force": false
 }
