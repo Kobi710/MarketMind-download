@@ -1,0 +1,10 @@
+{
+  "tag": "android-v7.4",
+  "title": "MarketMind AI 7.4",
+  "notes": "בלי תפריט פתיחה: הנתונים מוצגים מיד והסנכרון רץ ברקע.\nבפתיחה בלי שינוי בשרת — רק בדיקה קצרה, בלי הורדה.",
+  "versionCode": 45,
+  "versionName": "7.4",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.4/MarketMind-AI.apk",
+  "appNotes": "בלי תפריט פתיחה — הכול נטען אוטומטית\nתחזית המדד והסריקות מהשרת, בלי אימון בטלפון\n\"מה החברה עושה\" בעברית לכל המניות",
+  "force": false
+}
