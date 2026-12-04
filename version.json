@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "7.4",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.4/MarketMind-AI.apk",
-  "notes": "בלי תפריט פתיחה — הכול נטען אוטומטית\nתחזית המדד והסריקות מהשרת, בלי אימון בטלפון\n\"מה החברה עושה\" בעברית לכל המניות",
+  "versionCode": 46,
+  "versionName": "7.5",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.5/MarketMind-AI.apk",
+  "notes": "בדיקת עדכון תוכנה ידנית: לחיצה על הלוגו למעלה\nבלי תפריט פתיחה — הכול נטען אוטומטית\nתחזית המדד והסריקות מהשרת",
   "force": false
 }
