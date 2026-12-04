@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "7.0",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.0/MarketMind-AI.apk",
-  "notes": "סריקה בשרת: תוצאות מוכנות תוך שניות\nכפתור סנכרון בכל לשונית\nפירוט מלא וגרף לכל מניה",
+  "versionCode": 42,
+  "versionName": "7.1",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.1/MarketMind-AI.apk",
+  "notes": "סריקות מהשרת: תוצאות מוכנות תוך שניות\nכפתור סנכרון בכל לשונית\nפירוט מלא וגרף לכל מניה",
   "force": false
 }
