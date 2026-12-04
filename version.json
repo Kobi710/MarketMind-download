@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "7.5",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.5/MarketMind-AI.apk",
-  "notes": "בדיקת עדכון תוכנה ידנית: לחיצה על הלוגו למעלה\nבלי תפריט פתיחה — הכול נטען אוטומטית\nתחזית המדד והסריקות מהשרת",
+  "versionCode": 47,
+  "versionName": "7.6",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.6/MarketMind-AI.apk",
+  "notes": "כותרות חדשות בעברית\nאזהרות משפטיות רק על ידיעות שבאמת עוסקות בחברה\nתוקן: סריקת ארה״ב מהשרת מגיעה שוב",
   "force": false
 }
