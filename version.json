@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "7.2",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.2/MarketMind-AI.apk",
-  "notes": "סריקות מהשרת: תוצאות מוכנות תוך שניות\nתוצאות מובנות כבר בהתקנה\nכפתור סנכרון בכל לשונית\nפירוט מלא וגרף לכל מניה",
+  "versionCode": 44,
+  "versionName": "7.3",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.3/MarketMind-AI.apk",
+  "notes": "תחזית המדד מחושבת בשרת — בלי אימון מודלים בטלפון\nסנכרון אחד: בפתיחה או בכפתור ⟳\n\"מה החברה עושה\" בעברית לכל המניות, כולל ארה״ב\nהנתונים מובנים כבר בהתקנה",
   "force": false
 }
