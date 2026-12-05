@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.9",
-  "title": "MarketMind AI 7.9",
-  "notes": "S&P 500 ונאסד״ק-100 בלשונית המדד, עם תחזית מהשרת (משתנים: VIX, תשואת אג״ח 10 שנים, מדד הדולר) וחדשות וול סטריט.",
-  "versionCode": 50,
-  "versionName": "7.9",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.9/MarketMind-AI.apk",
-  "appNotes": "חדש: S&P 500 ונאסד״ק-100 בלשונית המדד",
+  "tag": "android-v7.10",
+  "title": "MarketMind AI 7.10",
+  "notes": "הסבר לכל נתון: כותרת עם קו תחתון מנוקד — לחיצה מציגה מה הנתון אומר ואיך לקרוא אותו (כ-160 נתונים).\nכולל גם את S&P 500 ונאסד״ק-100 מגרסה 7.9.",
+  "versionCode": 51,
+  "versionName": "7.10",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.10/MarketMind-AI.apk",
+  "appNotes": "חדש: לחיצה על כל כותרת עם קו מנוקד מסבירה מה הנתון אומר\nS&P 500 ונאסד״ק-100 בלשונית המדד",
   "force": false
 }
