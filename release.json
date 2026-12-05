@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.10",
-  "title": "MarketMind AI 7.10",
-  "notes": "הסבר לכל נתון: כותרת עם קו תחתון מנוקד — לחיצה מציגה מה הנתון אומר ואיך לקרוא אותו (כ-160 נתונים).\nכולל גם את S&P 500 ונאסד״ק-100 מגרסה 7.9.",
-  "versionCode": 51,
-  "versionName": "7.10",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.10/MarketMind-AI.apk",
-  "appNotes": "חדש: לחיצה על כל כותרת עם קו מנוקד מסבירה מה הנתון אומר\nS&P 500 ונאסד״ק-100 בלשונית המדד",
+  "tag": "android-v7.11",
+  "title": "MarketMind AI 7.11",
+  "notes": "דולר/שקל ויורו/שקל בלשונית המדד, עם תחזית מהשרת (משתנים: מדד הדולר, תשואות אג״ח בארה״ב, VIX, S&P 500, EIS, יורו/דולר) וחדשות מט״ח.",
+  "versionCode": 52,
+  "versionName": "7.11",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.11/MarketMind-AI.apk",
+  "appNotes": "חדש: דולר/שקל ויורו/שקל בלשונית המדד\nS&P 500 ונאסד״ק-100\nהסבר בלחיצה על כל נתון",
   "force": false
 }
