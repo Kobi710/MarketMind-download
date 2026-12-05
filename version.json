@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "7.10",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.10/MarketMind-AI.apk",
-  "notes": "חדש: לחיצה על כל כותרת עם קו מנוקד מסבירה מה הנתון אומר\nS&P 500 ונאסד״ק-100 בלשונית המדד",
+  "versionCode": 52,
+  "versionName": "7.11",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.11/MarketMind-AI.apk",
+  "notes": "חדש: דולר/שקל ויורו/שקל בלשונית המדד\nS&P 500 ונאסד״ק-100\nהסבר בלחיצה על כל נתון",
   "force": false
 }
