@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "7.8",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.8/MarketMind-AI.apk",
-  "notes": "מוצג על מה מבוסס הדירוג בכל שוק ומה מוכח\nשיפור קטן למודל בארה״ב",
+  "versionCode": 50,
+  "versionName": "7.9",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.9/MarketMind-AI.apk",
+  "notes": "חדש: S&P 500 ונאסד״ק-100 בלשונית המדד",
   "force": false
 }
