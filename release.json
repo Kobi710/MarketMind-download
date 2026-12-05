@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.12",
-  "title": "MarketMind AI 7.12",
-  "notes": "תיקון: מעבר בין מדדים אימן מודלים בטלפון כשקובץ המדדים בשרת התעדכן בלי סריקת מניות חדשה. עכשיו התחזית נמשכת מהשרת גם במקרה הזה.",
-  "versionCode": 53,
-  "versionName": "7.12",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.12/MarketMind-AI.apk",
-  "appNotes": "תיקון: מעבר בין מדדים ומטבעות מיידי — בלי אימון מודלים בטלפון",
+  "tag": "android-v7.13",
+  "title": "MarketMind AI 7.13",
+  "notes": "שם המניה מוצג במלואו (עד שתי שורות, בכיוון הנכון לשמות באנגלית) ברשימות, במעקב ובכותרת הגרף.",
+  "versionCode": 54,
+  "versionName": "7.13",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.13/MarketMind-AI.apk",
+  "appNotes": "שמות מניות מוצגים במלואם",
   "force": false
 }
