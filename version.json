@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "7.12",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.12/MarketMind-AI.apk",
-  "notes": "תיקון: מעבר בין מדדים ומטבעות מיידי — בלי אימון מודלים בטלפון",
+  "versionCode": 54,
+  "versionName": "7.13",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.13/MarketMind-AI.apk",
+  "notes": "שמות מניות מוצגים במלואם",
   "force": false
 }
