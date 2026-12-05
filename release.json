@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.8",
-  "title": "MarketMind AI 7.8",
-  "notes": "שקיפות: במסך המנועים מופיע על מה מבוסס הדירוג בכל שוק ומה ההוכחה לכך (מודל / מומנטום / מדדים תיאוריים).\nארה״ב: משתני שוק כלליים הוצאו מהמודל (הוסיפו רעש).\nכרגע: ת״א — דירוג מוכח (IC 0.095, t=5.4); ארה״ב — דירוג תיאורי, ללא יתרון מוכח.",
-  "versionCode": 49,
-  "versionName": "7.8",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.8/MarketMind-AI.apk",
-  "appNotes": "מוצג על מה מבוסס הדירוג בכל שוק ומה מוכח\nשיפור קטן למודל בארה״ב",
+  "tag": "android-v7.9",
+  "title": "MarketMind AI 7.9",
+  "notes": "S&P 500 ונאסד״ק-100 בלשונית המדד, עם תחזית מהשרת (משתנים: VIX, תשואת אג״ח 10 שנים, מדד הדולר) וחדשות וול סטריט.",
+  "versionCode": 50,
+  "versionName": "7.9",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.9/MarketMind-AI.apk",
+  "appNotes": "חדש: S&P 500 ונאסד״ק-100 בלשונית המדד",
   "force": false
 }
