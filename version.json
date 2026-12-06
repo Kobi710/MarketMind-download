@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "7.14",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.14/MarketMind-AI.apk",
-  "notes": "גרפים בצבע לפי כיוון: ירוק לעלייה, אדום לירידה",
+  "versionCode": 56,
+  "versionName": "7.15",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.15/MarketMind-AI.apk",
+  "notes": "כפתור \"יום\" בגרף + תשואה לפי הטווח שנבחר",
   "force": false
 }
