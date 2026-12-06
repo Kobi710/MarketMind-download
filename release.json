@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.14",
-  "title": "MarketMind AI 7.14",
-  "notes": "צבע הגרפים לפי כיוון: ירוק כשהמחיר עלה בתקופה המוצגת, אדום כשירד. התחזית צבועה לפי כיוון החציון.",
-  "versionCode": 55,
-  "versionName": "7.14",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.14/MarketMind-AI.apk",
-  "appNotes": "גרפים בצבע לפי כיוון: ירוק לעלייה, אדום לירידה",
-  "force": false
+ "tag": "android-v7.15",
+ "title": "MarketMind AI 7.15",
+ "notes": "• כפתור \"יום\" בגרף — מציג את יום המסחר האחרון (תוך-יומי, מול הסגירה הקודמת)\n• התשואה ליד המחיר מתעדכנת לפי הטווח שנבחר: יום / חודש / 3 ח׳ / שנה וכו׳",
+ "versionCode": 56,
+ "versionName": "7.15",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.15/MarketMind-AI.apk",
+ "appNotes": "כפתור \"יום\" בגרף + תשואה לפי הטווח שנבחר",
+ "force": false
 }
