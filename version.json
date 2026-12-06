@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "7.17",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.17/MarketMind-AI.apk",
-  "notes": "מסך מדדים חדש + השוואת שני מדדים על אותו גרף",
+  "versionCode": 59,
+  "versionName": "7.18",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.18/MarketMind-AI.apk",
+  "notes": "הסברים מפורטים עם דוגמאות לכל ערך",
   "force": false
 }
