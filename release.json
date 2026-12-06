@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.13",
-  "title": "MarketMind AI 7.13",
-  "notes": "שם המניה מוצג במלואו (עד שתי שורות, בכיוון הנכון לשמות באנגלית) ברשימות, במעקב ובכותרת הגרף.",
-  "versionCode": 54,
-  "versionName": "7.13",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.13/MarketMind-AI.apk",
-  "appNotes": "שמות מניות מוצגים במלואם",
+  "tag": "android-v7.14",
+  "title": "MarketMind AI 7.14",
+  "notes": "צבע הגרפים לפי כיוון: ירוק כשהמחיר עלה בתקופה המוצגת, אדום כשירד. התחזית צבועה לפי כיוון החציון.",
+  "versionCode": 55,
+  "versionName": "7.14",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.14/MarketMind-AI.apk",
+  "appNotes": "גרפים בצבע לפי כיוון: ירוק לעלייה, אדום לירידה",
   "force": false
 }
