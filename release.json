@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.15",
- "title": "MarketMind AI 7.15",
- "notes": "• כפתור \"יום\" בגרף — מציג את יום המסחר האחרון (תוך-יומי, מול הסגירה הקודמת)\n• התשואה ליד המחיר מתעדכנת לפי הטווח שנבחר: יום / חודש / 3 ח׳ / שנה וכו׳",
- "versionCode": 56,
- "versionName": "7.15",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.15/MarketMind-AI.apk",
- "appNotes": "כפתור \"יום\" בגרף + תשואה לפי הטווח שנבחר",
+ "tag": "android-v7.16",
+ "title": "MarketMind AI 7.16",
+ "notes": "• תיק ומעקב: גרף קטן של מסחר היום + שינוי יומי ליד שם כל מניה\n• בפתיחת מניה בתיק/מעקב: גרף עם יום / חודש / 3 ח׳ / שנה — ברירת מחדל יום, התשואה לפי הטווח שנבחר",
+ "versionCode": 57,
+ "versionName": "7.16",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.16/MarketMind-AI.apk",
+ "appNotes": "גרף יומי ושינוי יומי בתיק ובמעקב",
  "force": false
 }
