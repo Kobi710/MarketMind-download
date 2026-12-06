@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.17",
- "title": "MarketMind AI 7.17",
- "notes": "• מסך ראשי חדש: רשימת המדדים (ת״א-125, ת״א-35, S&P 500, נאסד״ק-100, דולר/שקל, יורו/שקל) עם גרף היום, מחיר ושינוי יומי\n• לחיצה על מדד פותחת את כל הנתונים שלו\n• השוואה: שני מדדים על אותו גרף, בצבעים שונים ועם שם על כל קו (באחוזים מתחילת הטווח)",
- "versionCode": 58,
- "versionName": "7.17",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.17/MarketMind-AI.apk",
- "appNotes": "מסך מדדים חדש + השוואת שני מדדים על אותו גרף",
+ "tag": "android-v7.18",
+ "title": "MarketMind AI 7.18",
+ "notes": "• הסברים מפורטים: לחיצה על כל ערך עם קו מקווקו מציגה הסבר, דוגמה, סולם צבעוני (כשרלוונטי) ו\"מה זה אומר עכשיו\" לפי המספר שעל המסך\n• כ-70 ערכים שלא היה להם הסבר קיבלו הסבר\n• תיקון: מספר הגרסה במסך המעבדה",
+ "versionCode": 59,
+ "versionName": "7.18",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.18/MarketMind-AI.apk",
+ "appNotes": "הסברים מפורטים עם דוגמאות לכל ערך",
  "force": false
 }
