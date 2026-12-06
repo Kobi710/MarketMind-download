@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "7.15",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.15/MarketMind-AI.apk",
-  "notes": "כפתור \"יום\" בגרף + תשואה לפי הטווח שנבחר",
+  "versionCode": 57,
+  "versionName": "7.16",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.16/MarketMind-AI.apk",
+  "notes": "גרף יומי ושינוי יומי בתיק ובמעקב",
   "force": false
 }
