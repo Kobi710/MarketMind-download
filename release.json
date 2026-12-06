@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.18",
- "title": "MarketMind AI 7.18",
- "notes": "• הסברים מפורטים: לחיצה על כל ערך עם קו מקווקו מציגה הסבר, דוגמה, סולם צבעוני (כשרלוונטי) ו\"מה זה אומר עכשיו\" לפי המספר שעל המסך\n• כ-70 ערכים שלא היה להם הסבר קיבלו הסבר\n• תיקון: מספר הגרסה במסך המעבדה",
- "versionCode": 59,
- "versionName": "7.18",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.18/MarketMind-AI.apk",
- "appNotes": "הסברים מפורטים עם דוגמאות לכל ערך",
+ "tag": "android-v7.19",
+ "title": "MarketMind AI 7.19",
+ "notes": "• סימן שאלה צהוב קטן במקום הקו המקווקו — מראה מה אפשר ללחוץ כדי לקבל הסבר\n• הסברים חדשים: רשימת המדדים, ההשוואה, הגרף היומי ועמודות המעקב\n• תיקון: ההשוואה יכלה להשוות מדד לעצמו (שני קווים זהים)",
+ "versionCode": 60,
+ "versionName": "7.19",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.19/MarketMind-AI.apk",
+ "appNotes": "סימן שאלה להסברים + תיקון בהשוואת מדדים",
  "force": false
 }
