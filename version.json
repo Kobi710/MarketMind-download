@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "7.21",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.21/MarketMind-AI.apk",
-  "notes": "השינוי היומי מתאפס בבוקר של יום מסחר חדש",
+  "versionCode": 63,
+  "versionName": "7.22",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.22/MarketMind-AI.apk",
+  "notes": "סנכרון חי בכל פתיחה + איפוס יומי לפי שעון ישראל",
   "force": false
 }
