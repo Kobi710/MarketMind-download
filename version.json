@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "7.22",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.22/MarketMind-AI.apk",
-  "notes": "סנכרון חי בכל פתיחה + איפוס יומי לפי שעון ישראל",
+  "versionCode": 64,
+  "versionName": "7.23",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.23/MarketMind-AI.apk",
+  "notes": "המשך הדירוג אחרי 10 המובילות + סינון לפי ענף",
   "force": false
 }
