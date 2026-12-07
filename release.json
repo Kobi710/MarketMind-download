@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.22",
- "title": "MarketMind AI 7.22",
- "notes": "• סנכרון חי בכל פתיחה, בחזרה לאפליקציה ובלחיצה על סנכרון: מחיר ושינוי של הרגע למדדים, לתיק (שווי, רווח, היום) ולמעקב\n• איפוס יומי לפי שעון ישראל לכל השווקים: מ-7:00 בבוקר, בימי מסחר ב׳–ו׳, גם ארה״ב מוצגת באפור עד פתיחת המסחר שם\n• תיקון: \"מה זה אומר עכשיו\" בהסברים לקח לפעמים מספר לא נכון מהכרטיס",
- "versionCode": 63,
- "versionName": "7.22",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.22/MarketMind-AI.apk",
- "appNotes": "סנכרון חי בכל פתיחה + איפוס יומי לפי שעון ישראל",
+ "tag": "android-v7.23",
+ "title": "MarketMind AI 7.23",
+ "notes": "• מניות: אחרי 10 המובילות — \"המשך הדירוג\", רשימה סגורה ומתומצתת של כל שאר המניות שנסרקו (מקום, שם, ענף, ציון AI, סיכוי לרווח בחודש). לחיצה על מניה פותחת את הניתוח המלא\n• סינון לפי ענף בתוך הרשימה",
+ "versionCode": 64,
+ "versionName": "7.23",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.23/MarketMind-AI.apk",
+ "appNotes": "המשך הדירוג אחרי 10 המובילות + סינון לפי ענף",
  "force": false
 }
