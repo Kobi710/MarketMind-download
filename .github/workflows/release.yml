@@ -9,16 +9,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Create release + upload APK
+      - name: Create release + upload APK and PC page
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG=$(jq -r .tag release.json); TITLE=$(jq -r .title release.json); jq -r .notes release.json > notes.md
+          FILES="MarketMind-AI.apk"; [ -f MarketMind-PC.html ] && FILES="$FILES MarketMind-PC.html"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" MarketMind-AI.apk --clobber
+            gh release upload "$TAG" $FILES --clobber
             gh release edit "$TAG" --title "$TITLE" --notes-file notes.md --latest
           else
-            gh release create "$TAG" MarketMind-AI.apk --target android --title "$TITLE" --notes-file notes.md --latest
+            gh release create "$TAG" $FILES --target android --title "$TITLE" --notes-file notes.md --latest
           fi
       - name: Point the in-app update check at it (android/version.json)
         run: |

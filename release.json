@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.24",
- "title": "MarketMind AI 7.24",
- "notes": "• סריקה ידנית: לפני הסריקה נשאלים מה הענף המועדף (ברירת מחדל: כל הענפים), ו-10 המובילות מדורגות בתוך הענף שנבחר\n• \"ענף מועדף: X · שנה\" — החלפת ענף מדרגת מחדש מיד, בלי לסרוק שוב\n• הסברים: לכל ערך עם מספר מוסבר מה הערך שנמדד אומר (RSI, ממוצעים מול המחיר הנוכחי, ATR, סטופ ויעדים, מכפילים, בטא ועוד) במקום דוגמה כללית",
- "versionCode": 65,
- "versionName": "7.24",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.24/MarketMind-AI.apk",
- "appNotes": "בחירת ענף בסריקה + הסברים לפי הערך שנמדד",
+ "tag": "android-v7.25",
+ "title": "MarketMind AI 7.25",
+ "notes": "• גרסת מחשב: הקובץ MarketMind-PC.html מצורף לגרסה — פותחים בדפדפן (Chrome/Edge) במחשב, עם סנכרון מלא מהשרת וקוד הפעלה\n• דשבורד במחשב: 4 רבעים — מדדים (מחיר, שינוי וגרף היום), התיק שלי, 10 המובילות, מעקב",
+ "versionCode": 66,
+ "versionName": "7.25",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.25/MarketMind-AI.apk",
+ "appNotes": "גרסת מחשב חדשה עם דשבורד",
  "force": false
 }
