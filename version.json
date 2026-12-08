@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "7.24",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.24/MarketMind-AI.apk",
-  "notes": "בחירת ענף בסריקה + הסברים לפי הערך שנמדד",
+  "versionCode": 66,
+  "versionName": "7.25",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.25/MarketMind-AI.apk",
+  "notes": "גרסת מחשב חדשה עם דשבורד",
   "force": false
 }
