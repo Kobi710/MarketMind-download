@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "7.28",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.28/MarketMind-AI.apk",
-  "notes": "תיקון שיתוף הגיבוי",
+  "versionCode": 70,
+  "versionName": "7.29",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.29/MarketMind-AI.apk",
+  "notes": "תיקוני גיבוי ותיאורי חברות",
   "force": false
 }
