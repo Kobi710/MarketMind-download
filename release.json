@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.28",
- "title": "MarketMind AI 7.28",
- "notes": "• תיקון \"שתף גיבוי\": הגיבוי כולל רק את הנתונים שלך (תיק, מעקב, הגדרות, רישיון) ולכן קטן ונשלח בלי בעיה. אם השיתוף נכשל — הגיבוי מועתק ללוח, ואם גם זה נכשל — נשמר כקובץ, תמיד עם הודעה",
- "versionCode": 69,
- "versionName": "7.28",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.28/MarketMind-AI.apk",
- "appNotes": "תיקון שיתוף הגיבוי",
+ "tag": "android-v7.29",
+ "title": "MarketMind AI 7.29",
+ "notes": "• הגיבוי כולל רק את הנתונים שלך: תיק, מעקב, הגדרות, הגדרות גרף וציורים, רישיון (בלי תרגומי חדשות ותיאורי חברות)\n• תיקון: תיאור מדד ת״א-125 הציג את ת״א-35 — לכל 4 המדדים יש עכשיו תיאור קבוע ונכון\n• ניקוי תיאורי חברות ישנים ושגויים שנשמרו בטלפון",
+ "versionCode": 70,
+ "versionName": "7.29",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.29/MarketMind-AI.apk",
+ "appNotes": "תיקוני גיבוי ותיאורי חברות",
  "force": false
 }
