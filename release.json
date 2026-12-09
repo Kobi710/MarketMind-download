@@ -1,10 +1,10 @@
 {
- "tag": "android-v7.30",
- "title": "MarketMind AI 7.30",
- "notes": "• \"📤 שתף קובץ גיבוי\" משתף קובץ (MarketMind-backup-תאריך.json) — לוואטסאפ, דרייב, מייל — ואפשר להעלות אותו בכלי אחר דרך \"📥 שחזר מקובץ גיבוי\"\n• במחשב: הקובץ יורד לתיקיית ההורדות",
- "versionCode": 71,
- "versionName": "7.30",
- "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.30/MarketMind-AI.apk",
- "appNotes": "שיתוף הגיבוי כקובץ",
+ "tag": "android-v7.31",
+ "title": "MarketMind AI 7.31",
+ "notes": "• גרסת מחשב: נפתחת ישר בדשבורד, בלי מסך פתיחה; לחיצה על הלוגו מציגה גרסה ושם מפתח\n• אחרי שחזור גיבוי — התיק מנותח מחדש אוטומטית, והדשבורד מציג את ההחזקות מיד\n• תיק בלי כמויות: הדשבורד מציג תשואות באחוזים במקום ₪0\n• מסך נמוך (מחשב נייד): כל רבע שומר על גובה מינימלי, והעמוד נגלל\n• תיקון סנכרון: תוצאות הסריקה נמשכות מיד בהפעלה",
+ "versionCode": 72,
+ "versionName": "7.31",
+ "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.31/MarketMind-AI.apk",
+ "appNotes": "תיקוני סנכרון ושחזור + שיפורים לגרסת המחשב",
  "force": false
 }
