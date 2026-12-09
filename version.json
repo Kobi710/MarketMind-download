@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "7.31",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.31/MarketMind-AI.apk",
-  "notes": "תיקוני סנכרון ושחזור + שיפורים לגרסת המחשב",
+  "versionCode": 73,
+  "versionName": "7.32",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.32/MarketMind-AI.apk",
+  "notes": "שיפורי טעינה בגרסת המחשב",
   "force": false
 }
