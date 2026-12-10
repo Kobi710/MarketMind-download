@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "7.32",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.32/MarketMind-AI.apk",
-  "notes": "שיפורי טעינה בגרסת המחשב",
+  "versionCode": 74,
+  "versionName": "7.33",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.33/MarketMind-AI.apk",
+  "notes": "ציון AI ממוטב לפי מחקר, פירוט מלא איך נקבע הציון, הסברים חדשים",
   "force": false
 }
