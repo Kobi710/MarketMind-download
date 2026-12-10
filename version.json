@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "7.36",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.36/MarketMind-AI.apk",
-  "notes": "מסך מלא, פתיחה ב-3 שניות, מסנן סיכון ברור",
+  "versionCode": 78,
+  "versionName": "7.37",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.37/MarketMind-AI.apk",
+  "notes": "חיבור ישיר למקורות החדשות ובנק ישראל, תיקון כלכליסט ו-Yahoo",
   "force": false
 }
