@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "7.35",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.35/MarketMind-AI.apk",
-  "notes": "תיקון מסנן הענף בין השווקים, הסבר מדויק למה מניה לא ב-10 המובילות",
+  "versionCode": 77,
+  "versionName": "7.36",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.36/MarketMind-AI.apk",
+  "notes": "מסך מלא, פתיחה ב-3 שניות, מסנן סיכון ברור",
   "force": false
 }
