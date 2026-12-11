@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.43",
-  "title": "MarketMind AI 7.43 — התראת חציית סטופ",
-  "notes": "• התראת הסטופ שונתה: \"⚠️ <מניה> חצתה את הסטופ · מחיר … · סטופ … (…). ייתכן שהסטופ אצל הברוקר בוצע — בדוק בחשבון המסחר.\"",
-  "versionCode": 84,
-  "versionName": "7.43",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.43/MarketMind-AI.apk",
-  "appNotes": "התראת חציית סטופ: בדוק אם הסטופ אצל הברוקר בוצע",
+  "tag": "android-v7.44",
+  "title": "MarketMind AI 7.44 — עדכון מתוך האפליקציה",
+  "notes": "• מעכשיו \"עדכן עכשיו\" מוריד את הגרסה בתוך האפליקציה (עם פס התקדמות) ופותח ישר את מסך ההתקנה — בלי דפדפן.\n• בפעם הראשונה אנדרואיד יבקש לאשר \"התקנת אפליקציות לא מוכרות\" עבור MarketMind.\n• העדכון הזה עצמו עדיין יורד דרך הדפדפן; מהעדכון הבא — מתוך האפליקציה.",
+  "versionCode": 85,
+  "versionName": "7.44",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.44/MarketMind-AI.apk",
+  "appNotes": "עדכון מתוך האפליקציה עם פס התקדמות",
   "force": false
 }
