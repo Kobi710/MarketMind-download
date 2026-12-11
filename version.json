@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "7.42",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.42/MarketMind-AI.apk",
-  "notes": "טבלת טווחים: סימון הטווח שנבחר ושורת ממוצע",
+  "versionCode": 84,
+  "versionName": "7.43",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.43/MarketMind-AI.apk",
+  "notes": "התראת חציית סטופ: בדוק אם הסטופ אצל הברוקר בוצע",
   "force": false
 }
