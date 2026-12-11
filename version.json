@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "7.40",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.40/MarketMind-AI.apk",
-  "notes": "סיכוי לרווח לפי טווח זמן, ניקוי נתוני ת״א",
+  "versionCode": 82,
+  "versionName": "7.41",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.41/MarketMind-AI.apk",
+  "notes": "סיכוי לרווח אחיד בכרטיס המניה",
   "force": false
 }
