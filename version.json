@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "7.44",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.44/MarketMind-AI.apk",
-  "notes": "עדכון מתוך האפליקציה עם פס התקדמות",
+  "versionCode": 86,
+  "versionName": "7.45",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.45/MarketMind-AI.apk",
+  "notes": "מסך פתיחה בלי סמל Play",
   "force": false
 }
