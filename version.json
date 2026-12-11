@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "7.38",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.38/MarketMind-AI.apk",
-  "notes": "תיקון חישוב \"מעל הממוצע\" בטבלת האיתותים",
+  "versionCode": 80,
+  "versionName": "7.39",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.39/MarketMind-AI.apk",
+  "notes": "10 המובילות: רק מניות עם סיכוי 53%+",
   "force": false
 }
