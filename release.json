@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.42",
-  "title": "MarketMind AI 7.42 — טבלת טווחים ברורה",
-  "notes": "• בטבלת \"סיכוי לרווח לפי טווח\" מסומנות (◀) השורות של הטווח שבחרת, ובטווח \"עד חצי שנה\" נוספה שורת הממוצע — אותו מספר שמופיע בראש הכרטיס.\n• בראש הכרטיס כתוב \"(ממוצע)\" כשהטווח הוא \"עד חצי שנה\".",
-  "versionCode": 83,
-  "versionName": "7.42",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.42/MarketMind-AI.apk",
-  "appNotes": "טבלת טווחים: סימון הטווח שנבחר ושורת ממוצע",
+  "tag": "android-v7.43",
+  "title": "MarketMind AI 7.43 — התראת חציית סטופ",
+  "notes": "• התראת הסטופ שונתה: \"⚠️ <מניה> חצתה את הסטופ · מחיר … · סטופ … (…). ייתכן שהסטופ אצל הברוקר בוצע — בדוק בחשבון המסחר.\"",
+  "versionCode": 84,
+  "versionName": "7.43",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.43/MarketMind-AI.apk",
+  "appNotes": "התראת חציית סטופ: בדוק אם הסטופ אצל הברוקר בוצע",
   "force": false
 }
