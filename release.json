@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.41",
-  "title": "MarketMind AI 7.41 — מספר אחד לסיכוי לרווח",
-  "notes": "• בראש כרטיס המניה: \"סיכוי לרווח\" לפי הטווח שנבחר (אותו מספר שלפיו ממוינות 10 המובילות). מתחתיו, בקטן: \"סימולציה לחודש\".\n• בטבלת \"סיכוי לרווח לפי טווח\" יש הסבר למה הסימולציה שונה ולמה הדירוג נשען על הטבלה.",
-  "versionCode": 82,
-  "versionName": "7.41",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.41/MarketMind-AI.apk",
-  "appNotes": "סיכוי לרווח אחיד בכרטיס המניה",
+  "tag": "android-v7.42",
+  "title": "MarketMind AI 7.42 — טבלת טווחים ברורה",
+  "notes": "• בטבלת \"סיכוי לרווח לפי טווח\" מסומנות (◀) השורות של הטווח שבחרת, ובטווח \"עד חצי שנה\" נוספה שורת הממוצע — אותו מספר שמופיע בראש הכרטיס.\n• בראש הכרטיס כתוב \"(ממוצע)\" כשהטווח הוא \"עד חצי שנה\".",
+  "versionCode": 83,
+  "versionName": "7.42",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.42/MarketMind-AI.apk",
+  "appNotes": "טבלת טווחים: סימון הטווח שנבחר ושורת ממוצע",
   "force": false
 }
