@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "7.46",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.46/MarketMind-AI.apk",
-  "notes": "סדר 10 המובילות בת״א: הסכמה בין המודלים, בלי להישען רק על זינוק",
+  "versionCode": 88,
+  "versionName": "7.47",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.47/MarketMind-AI.apk",
+  "notes": "ציון AI כולל התאמת עוצמה — הציון הגבוה הוא המקום הראשון",
   "force": false
 }
