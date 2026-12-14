@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.45",
-  "title": "MarketMind AI 7.45 — מסך פתיחה נקי",
-  "notes": "• הוסר סמל ה-Play שהופיע במסך הפתיחה לפני שהסרטון התחיל.\n• (מ-7.44) העדכון יורד ומותקן מתוך האפליקציה.",
-  "versionCode": 86,
-  "versionName": "7.45",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.45/MarketMind-AI.apk",
-  "appNotes": "מסך פתיחה בלי סמל Play",
+  "tag": "android-v7.46",
+  "title": "MarketMind AI 7.46 — מקום ראשון לפי הסכמה, לא לפי זינוק",
+  "notes": "• ת״א: הסדר בתוך 10 המובילות נקבע לפי הסכמה בין ציון ה-AI לדירוג ה-ML, ומניה שזינקה חזק בחודש או ב-3 החודשים האחרונים יורדת בסדר.\n• במחקר על 2012–2026: 3 הראשונות ניצחו את המניה החציונית ב-60.5% מהחודשים (58% קודם), והעודף החציוני עלה מ-1.1% ל-1.4%.\n• בכרטיס מניה שהוזזה מטה מופיע הסבר.",
+  "versionCode": 87,
+  "versionName": "7.46",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.46/MarketMind-AI.apk",
+  "appNotes": "סדר 10 המובילות בת״א: הסכמה בין המודלים, בלי להישען רק על זינוק",
   "force": false
 }
