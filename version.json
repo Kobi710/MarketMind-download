@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "7.45",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.45/MarketMind-AI.apk",
-  "notes": "מסך פתיחה בלי סמל Play",
+  "versionCode": 87,
+  "versionName": "7.46",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.46/MarketMind-AI.apk",
+  "notes": "סדר 10 המובילות בת״א: הסכמה בין המודלים, בלי להישען רק על זינוק",
   "force": false
 }
