@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "7.47",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.47/MarketMind-AI.apk",
-  "notes": "ציון AI כולל התאמת עוצמה — הציון הגבוה הוא המקום הראשון",
+  "versionCode": 89,
+  "versionName": "7.48",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.48/MarketMind-AI.apk",
+  "notes": "תיקון מנוע התמחור, TSEM/ATEX/SOXX בסריקה, סריקה אחרי סגירת ארה״ב",
   "force": false
 }
