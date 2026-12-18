@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.48",
-  "title": "MarketMind AI 7.48 — תיקון מנוע התמחור + מניות חדשות",
-  "notes": "• תוקן מנוע \"תמחור ואפסייד\": עכשיו הוא דירוג של התשואה הצפויה ל-6 חודשים מול כל המניות. קודם 42% ממניות ארה״ב קיבלו 100 והמנוע לא הבדיל ביניהן. במחקר זה שיפר מעט את 10 המובילות בארה״ב.\n• נוספו לסריקת ארה״ב: טאואר (TSEM), Anterix (ATEX) ותעודת השבבים SOXX.\n• סריקת שרת נוספת אחרי סגירת וול סטריט (00:45), כך שבבוקר הרשימות כוללות את כל יום המסחר בארה״ב.",
-  "versionCode": 89,
-  "versionName": "7.48",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.48/MarketMind-AI.apk",
-  "appNotes": "תיקון מנוע התמחור, TSEM/ATEX/SOXX בסריקה, סריקה אחרי סגירת ארה״ב",
+  "tag": "android-v7.49",
+  "title": "MarketMind AI 7.49 — 345 מניות בוול סטריט",
+  "notes": "• רשימת מניות ארה״ב גדלה מ-213 ל-345: תוכנה וסייבר (Palo Alto, Fortinet, Snowflake…), שבבים ואחסון (Western Digital, Seagate, SanDisk, Celestica…), אנרגיה ותשתיות, ביטחון וחלל, פארמה ומכשור רפואי (Pfizer, Abbott, Boston Scientific…), צריכה, תעופה ורכב (Tesla, Rivian, Carvana…), בנקים ובורסות (Goldman, BlackRock, KKR…), תעשייה ותקשורת, קריפטו וספקולטיבי (MicroStrategy, GameStop…), ישראליות (Camtek, Nova, Mobileye, ZIM).\n• סריקת השרת כבר כוללת אותן; הגרסה הזו מכניסה אותן גם לסריקה ידנית במכשיר.",
+  "versionCode": 90,
+  "versionName": "7.49",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.49/MarketMind-AI.apk",
+  "appNotes": "345 מניות בוול סטריט",
   "force": false
 }
