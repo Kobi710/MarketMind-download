@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "7.48",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.48/MarketMind-AI.apk",
-  "notes": "תיקון מנוע התמחור, TSEM/ATEX/SOXX בסריקה, סריקה אחרי סגירת ארה״ב",
+  "versionCode": 90,
+  "versionName": "7.49",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.49/MarketMind-AI.apk",
+  "notes": "345 מניות בוול סטריט",
   "force": false
 }
