@@ -1,10 +1,10 @@
 {
-  "tag": "android-v7.49",
-  "title": "MarketMind AI 7.49 — 345 מניות בוול סטריט",
-  "notes": "• רשימת מניות ארה״ב גדלה מ-213 ל-345: תוכנה וסייבר (Palo Alto, Fortinet, Snowflake…), שבבים ואחסון (Western Digital, Seagate, SanDisk, Celestica…), אנרגיה ותשתיות, ביטחון וחלל, פארמה ומכשור רפואי (Pfizer, Abbott, Boston Scientific…), צריכה, תעופה ורכב (Tesla, Rivian, Carvana…), בנקים ובורסות (Goldman, BlackRock, KKR…), תעשייה ותקשורת, קריפטו וספקולטיבי (MicroStrategy, GameStop…), ישראליות (Camtek, Nova, Mobileye, ZIM).\n• סריקת השרת כבר כוללת אותן; הגרסה הזו מכניסה אותן גם לסריקה ידנית במכשיר.",
-  "versionCode": 90,
-  "versionName": "7.49",
-  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.49/MarketMind-AI.apk",
-  "appNotes": "345 מניות בוול סטריט",
+  "tag": "android-v7.50",
+  "title": "MarketMind AI 7.50 — פתיחה מהירה",
+  "notes": "• פתיחה מהירה: האפליקציה לא מאמנת מודלים ולא מנתחת את כל התיק מחדש בכל כניסה\n• ניתוח התיק מתעדכן כשהתיק משתנה, כשיש סריקה חדשה או אחרי 12 שעות, בדרך כלל ברקע\n• סרטון הפתיחה קצר יותר, ונגיעה במסך מדלגת עליו\n• הודעה ברורה כשהתחזית ישנה\n• סריקה מקומית חדשה לא נדרסת כשנתוני השרת ישנים",
+  "versionCode": 91,
+  "versionName": "7.50",
+  "url": "https://github.com/Kobi710/MarketMind-download/releases/download/android-v7.50/MarketMind-AI.apk",
+  "appNotes": "פתיחה מהירה יותר",
   "force": false
 }
